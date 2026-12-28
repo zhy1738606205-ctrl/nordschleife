@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>纽北试驾 3.4 · GLE 350 4MATIC</title>
+<meta name="description" content="在纽博格林北环驾驶 GLE 350，支持电脑网页试驾、驾驶席回放和 Mac 下载。">
+<meta property="og:image" content="https://zhy1738606205-ctrl.github.io/nordschleife/cabin.jpg">
+<meta name="theme-color" content="#101616"><link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="road.css">
+</head>
+<body>
+<main id="home">
+<div class="back"></div>
+<header><div class="mark"><i></i> NORDSCHLEIFE</div><nav><button id="keys">操作说明</button><a href="https://github.com/zhy1738606205-ctrl/nordschleife" target="_blank" rel="noopener">GitHub ↗</a></nav></header>
+<section class="intro">
+<div class="eyebrow"><span>01</span>　/　NÜRBURGRING　·　DE</div>
+<h1>纽北试驾</h1>
+<div class="model">GLE 350 <b>4MATIC</b><em>V3.4</em></div>
+<div class="actions"><button id="go" class="green">开始试驾 <span>→</span></button><button id="watch" class="dark">▷　驾驶席回放 <small>0:29</small></button></div>
+<p class="hint" id="hint">电脑键盘操作 · 网页版首次加载约 188 MB</p>
+<a class="download" href="https://github.com/zhy1738606205-ctrl/nordschleife/releases/download/v3.4/Nordschleife-3.4-macOS-arm64.zip">↓　下载 Mac 原版 <small>Apple 芯片 · 220 MB</small></a>
+</section>
+<footer><div class="tele"><b>20.82 <small>km</small></b><span>赛道全长</span></div><div class="tele"><b>42</b><span>路段标记</span></div><div class="line"></div><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a><button id="credits">素材与许可</button><img src="ring.svg" alt="北环线路"></footer>
+</main>
+<dialog id="info"><form method="dialog"><button aria-label="关闭">×</button></form><div id="content"></div></dialog>
+<section id="sim" hidden>
+<div id="bar"><button id="leave">← 返回</button><strong>纽北试驾　3.4</strong><span>W 起步　A / D 转向　S 刹车　Q 自动驾车　C 视角</span><button id="wide">全屏</button></div>
+<div id="stage"><canvas id="road" width="1280" height="800" tabindex="0" aria-label="北环赛道驾驶画面"></canvas></div>
+<div id="cover"><img src="ring.svg" alt=""><h2 id="state" role="status">正在加载赛道</h2><progress max="100" value="0"></progress><p id="status">准备引擎</p><button id="again" hidden>重新加载</button></div>
+</section>
+<script src="drive.js" defer></script><script src="start.js" defer></script>
+</body></html>
